@@ -1,6 +1,4 @@
-![Extract 'Em! icon](/tmccoid-tech/extract-em/raw/main/icons/extractem-32px.png)
-
-### About Extract 'Em!
+### ![Extract 'Em! icon](/tmccoid-tech/extract-em/raw/main/icons/extractem-32px.png) About Extract 'Em!
 
 Extract Em! is an add-on/extension for the [Mozilla Thunderbird](https://www.thunderbird.net/) email client application.
 
