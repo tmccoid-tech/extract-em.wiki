@@ -25,7 +25,22 @@ This extension extracts attachments from a folder or an entire account, or allow
 Coming soon...
 
 ### Options
-Coming soon...
+* **Use interactive UI**
+    > Fully interactive UI; allows for selection of specific attachments to extract
+* **Display QuickMenu**
+    > Displays a shortcut menu when Extract 'Em! is opened 
+* **Extract immediate**
+    > Saves all attachments from messages in the selected folder with limited user intervention; excludes sub-folders
+    * **Include sub-folders**
+        > Includes attachments in sub-folders during immediate extraction
+    * **Use "silent" mode**
+        > Omits UI presentation, with the exception of the save prompt
+* **Preserve folder structure**
+    > Stores the attachments in the .zip archive in the same folders they reside under in Thunderbird 
+* **Default grouping:** [ None | By author | By Folder | By file extension ]
+    > Groups items in the Attachment List according to the specified attribute 
+* **Image preview:** [ None | Small | Medium | Large ]
+    > Specifies the size of the Preview Image for items in the Attachment List 
 
 ### Acknowledgments
 
