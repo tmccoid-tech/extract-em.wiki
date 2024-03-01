@@ -22,7 +22,15 @@ This extension extracts attachments from a folder or an entire account, or allow
     5. When the Save prompt is presented, a destination filesystem folder and filename may be provided to replace the defaults.
 
 ### Screenshots
+Coming soon...
 
 ### Options
+Coming soon...
 
 ### Acknowledgments
+
+I would like to express my gratitude to the following parties for their contributions and assistance regarding this project:
+
+* The developer Deimios, whose [Attachment Saver](https://addons.thunderbird.net/en-US/thunderbird/addon/attachment-saver) extension provided me with a starting point and directed me to the following:
+* The [JSZip library](https://stuk.github.io/jszip/) which provided the .zip file packaging component, originally programmed by [Stuart K.](https://stuartk.com/)
+* The various contributors to the [Thunderbird Add-on Developers](https://thunderbird.topicbox.com/groups/addons) forum who were prompt and most helpful in responding to my questions.
