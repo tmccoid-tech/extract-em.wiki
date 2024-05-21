@@ -21,9 +21,6 @@ This extension extracts attachments from a folder or an entire account, or allow
         2. Alternatively, specific attachments can be included/excluded by selecting the Attachment List tab and using the provided checkboxes for individual attachment selection.
     5. When the Save prompt is presented, a destination filesystem folder and filename may be provided to replace the defaults.
 
-### Screenshots
-Coming soon...
-
 ### Options
 * **Use interactive UI**
     > Fully interactive UI; allows for selection of specific attachments to extract
@@ -35,8 +32,15 @@ Coming soon...
         > Includes attachments in sub-folders during immediate extraction
     * **Use "silent" mode**
         > Omits UI presentation, with the exception of the save prompt
+
+***
+
+* **Include embedded images**
+    > Identifies and includes images embedded in the message body (inline images)
 * **Preserve folder structure**
     > Stores the attachments in the .zip archive in the same folders they reside under in Thunderbird 
+* **Use enhanced logging**
+    > Outputs additional troubleshooting information to the debugger console
 * **Default grouping:** [ None | By author | By Folder | By file extension ]
     > Groups items in the Attachment List according to the specified attribute 
 * **Image preview:** [ None | Small | Medium | Large ]
@@ -49,3 +53,22 @@ I would like to express my gratitude to the following parties for their contribu
 * The developer Deimios, whose [Attachment Saver](https://addons.thunderbird.net/en-US/thunderbird/addon/attachment-saver) extension provided me with a starting point and directed me to the following:
 * The [JSZip library](https://stuk.github.io/jszip/) which provided the .zip file packaging component, originally programmed by [Stuart K.](https://stuartk.com/)
 * The various contributors to the [Thunderbird Add-on Developers](https://thunderbird.topicbox.com/groups/addons) forum who were prompt and most helpful in responding to my questions.
+
+### Screenshots
+![Select Source](https://tmccoid.tech/images/extractem/screenshots/EE-01%20Context%20Menu.png)
+
+***
+
+![Quick Menu](https://tmccoid.tech/images/extractem/screenshots/EE-02_02%20Quick%20Menu.png)
+
+***
+
+![Immediate Extraction](https://tmccoid.tech/images/extractem/screenshots/EE-03_03%20Extract%20Immediate.png)
+
+***
+
+![Let Me Choose](https://tmccoid.tech/images/extractem/screenshots/EE-04_03%20Let%20Me%20Choose.png)
+
+***
+
+![Attachment List](https://tmccoid.tech/images/extractem/screenshots/EE-05_02%20Attachment%20List.png)
