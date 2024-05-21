@@ -48,7 +48,7 @@ This extension extracts attachments from a folder or an entire account, or allow
 
 ### Acknowledgments
 
-I would like to express my gratitude to the following parties for their contributions and assistance regarding this project:
+I would like to express my gratitude to the following for their contributions and assistance regarding this project:
 
 * The developer Deimios, whose [Attachment Saver](https://addons.thunderbird.net/en-US/thunderbird/addon/attachment-saver) extension provided me with a starting point
 * The [zip.js library](https://github.com/gildas-lormeau/zip.js) which provides the current .zip file packaging component (courtesy of gildas-lormeau)
