@@ -14,7 +14,7 @@ This extension extracts attachments from a folder or an entire account, or allow
     4. _An option for including embedded (inline-attached) images in the extraction process is also provided._
 3. Extract Immediate: attachment discovery and packaging progress are displayed; once complete, a prompt is provided for .zip file destination selection and filename assignment.
 4. Let Me Choose: a screen presenting all folders and subfolders in the selected source is displayed.
-    1. Select the specific folders to be included in attachment discovery, using the checkbox for individual folder selection and the folder label for toggling selection of associated subfolders. A checkbox is provided in the Embeds column for toggling inclusion of inline-attached images
+    1. Select the specific folders to be included in attachment discovery, using the checkbox for individual folder selection and the folder label for toggling selection of associated subfolders. A checkbox is provided in the Embeds column for toggling inclusion of inline-attached images.
     2. Click the Discover Attachments button to find all attachments in the selected folders.
     3. After discovery, if desired, select specific folders to further reduce the set of attachments to be included in packaging.
     4. To extract:
