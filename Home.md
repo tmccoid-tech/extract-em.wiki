@@ -52,7 +52,7 @@ I would like to express my gratitude to the following for their contributions an
 
 * The developer Deimios, whose [Attachment Saver](https://addons.thunderbird.net/en-US/thunderbird/addon/attachment-saver) extension provided me with a starting point
 * The [zip.js library](https://github.com/gildas-lormeau/zip.js) which provides the current .zip file packaging component (courtesy of gildas-lormeau)
-* The [JSZip library](https://stuk.github.io/jszip/) which provided the .zip file packaging component through version 1.1.2 of Extract 'Em!, originally programmed by [Stuart K.](https://stuartk.com/)
+* The [JSZip library](https://stuk.github.io/jszip/) which provided the .zip file packaging component through version 1.1.2 of Extract 'Em! (courtesy of [Stuart K.](https://stuartk.com/))
 * The various contributors offering their translation services
 * The various contributors to the [Thunderbird Add-on Developers](https://thunderbird.topicbox.com/groups/addons) forum who are prompt and most helpful in responding to inquiries.
 
