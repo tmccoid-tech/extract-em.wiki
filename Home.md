@@ -8,12 +8,13 @@ This extension extracts attachments from a folder or an entire account, or allow
 
 1. Right-click on an account, a folder, or a message to provide the attachment source, and select the Extract 'Em! item from the context menu. (Note: selecting a message sets the containing folder as the source.)
 2. If an account is selected, a screen will be displayed allowing for the selection of a subset of folders for extraction (the "Let Me Choose" option). If a folder or message is selected, the Quick Menu is displayed with the following options:
-    1. Extract 'Em!: discovers all attachments in the selected folder and packages them in the .zip file immediately (subfolders omitted)
-    2. Extract 'Em! (+ subfolders): includes subfolders in the immediate extraction
-    3. Let Me Choose: allows selection of specific folders/subfolders for discovery, and specific attachments for inclusion
+    1. **Extract 'Em!**: discovers all attachments in the selected folder and packages them in the .zip file immediately (subfolders omitted)
+    2. **Extract 'Em! (+ subfolders)**: includes subfolders in the immediate extraction
+    3. **Let Me Choose**: allows selection of specific folders/subfolders for discovery, and specific attachments for inclusion
+    4. _An option for including embedded (inline-attached) images in the extraction process is also provided._
 3. Extract Immediate: attachment discovery and packaging progress are displayed; once complete, a prompt is provided for .zip file destination selection and filename assignment.
 4. Let Me Choose: a screen presenting all folders and subfolders in the selected source is displayed.
-    1. Select the specific folders to be included in attachment discovery, using the checkbox for individual folder selection and the folder label for toggling selection of associated subfolders.
+    1. Select the specific folders to be included in attachment discovery, using the checkbox for individual folder selection and the folder label for toggling selection of associated subfolders. A checkbox is provided in the Embeds column for toggling inclusion of inline-attached images
     2. Click the Discover Attachments button to find all attachments in the selected folders.
     3. After discovery, if desired, select specific folders to further reduce the set of attachments to be included in packaging.
     4. To extract:
