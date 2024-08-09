@@ -36,6 +36,8 @@ This extension extracts attachments from a folder or an entire account, or allow
 
 ***
 
+* **Use filename pattern**
+    > Replaces the original attachment filename with one constructed from message attributes
 * **Include embedded images**
     > Identifies and includes images embedded in the message body (inline images)
 * **Preserve folder structure**
