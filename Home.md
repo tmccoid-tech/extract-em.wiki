@@ -36,10 +36,16 @@ This extension extracts attachments from a folder or an entire account, or allow
 
 ***
 
+* **Always prompt for save location**
+    > If checked, the user is always prompted to select a save directory; otherwise, files are directly saved to the folder specified in the Thunderbird settings
 * **Use filename pattern**
     > Replaces the original attachment filename with one constructed from message attributes
 * **Include embedded images**
     > Identifies and includes images embedded in the message body (inline images)
+* **Use file type filter**
+    > Limits results to selected file types, specified by extension (.jpg, .mp3, .mov, etc.)
+* **Omit duplicates**
+    > Omits duplicate (identical filename and size) attachments; does not pertain to embeds
 * **Preserve folder structure**
     > Stores the attachments in the .zip archive in the same folders they reside under in Thunderbird 
 * **Use enhanced logging**
