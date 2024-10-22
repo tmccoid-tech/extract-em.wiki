@@ -11,8 +11,10 @@ This extension extracts attachments from a folder or an entire account, or allow
     1. **Extract 'Em!**: discovers all attachments in the selected folder and packages them in the .zip file immediately (subfolders omitted)
     2. **Extract 'Em! (+ subfolders)**: includes subfolders in the immediate extraction
     3. **Let Me Choose**: allows selection of specific folders/subfolders for discovery, and specific attachments for inclusion
-    4. _An option for including embedded (inline-attached) images in the extraction process is also provided._
-3. Extract Immediate: attachment discovery and packaging progress are displayed; once complete, a prompt is provided for .zip file destination selection and filename assignment.
+    4. Additional options:
+        1. Include embedded images (image attachments which are contained within the message body rather than traditionally attached)
+        2. Use file type filter: allows for limiting extraction to selected file types specified by file extension
+3. Extract Immediate: attachment discovery and packaging progress are displayed; package files are saved to the file system*.
 4. Let Me Choose: a screen presenting all folders and subfolders in the selected source is displayed.
     1. Select the specific folders to be included in attachment discovery, using the checkbox for individual folder selection and the folder label for toggling selection of associated subfolders. A checkbox is provided in the Embeds column for toggling inclusion of inline-attached images.
     2. Click the Discover Attachments button to find all attachments in the selected folders.
@@ -20,7 +22,11 @@ This extension extracts attachments from a folder or an entire account, or allow
     4. To extract:
         1. Click the Extract 'Em! button to package all attachments in the selected folders.
         2. Alternatively, specific attachments can be included/excluded by selecting the Attachment List tab and using the provided checkboxes for individual attachment selection.
-    5. When the Save prompt is presented, a destination filesystem folder and filename may be provided to replace the defaults.
+    5. See the * note regarding saving of package files.
+
+\* Extracted attachments are packaged in .zip archive files.  Where these files are saved is dependent on the "Always prompt for save location" option:
+* If this option is checked, then the user will always be prompted for the directory in which to save each package file
+* Otherwise, each package file is saved in the folder specified under the Thunderbird setting labeled "Save files to" in the General | Files & Attachments section
 
 ### Options
 * **Use interactive UI**
