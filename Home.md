@@ -89,3 +89,11 @@ I would like to express my gratitude to the following for their contributions an
 ***
 
 ![Attachment List](https://tmccoid.tech/images/extractem/screenshots/EE-05_03%20Attachment%20List.png)
+
+***
+
+![Attachment List](https://tmccoid.tech/images/extractem/screenshots/EE-07%20File%20Type%20Filter.png)
+
+***
+
+![Attachment List](https://tmccoid.tech/images/extractem/screenshots/EE-08%20Filename%20Pattern.png)
