@@ -1,4 +1,4 @@
-Extract Em! is an add-on/extension for the [Mozilla Thunderbird](https://www.thunderbird.net/) email client application.
+![Extract 'Em! icon](/tmccoid-tech/extract-em/raw/main/icons/extractem-32px.png) Extract Em! is an add-on/extension for the [Mozilla Thunderbird](https://www.thunderbird.net/) email client application.
 
 This extension extracts attachments from a folder or an entire account. By default, extracted attachments are packaged in one or more .zip files.
 
