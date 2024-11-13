@@ -16,4 +16,4 @@ Options are also provided to inclue embeds (inline-attached images) and apply a 
 
 ***
 
-For more detailed instructions, please view the Advanced Use tab of the [Extract 'Em! documentation](https://tmccoid.tech/extractem).
+For more detailed instructions, please view the **Advanced Use** tab of the [Extract 'Em! documentation](https://tmccoid.tech/extractem).
