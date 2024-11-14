@@ -12,8 +12,13 @@ If a folder or message is selected as the “extraction source”, the Quickmenu
 
 If an account is selected as the source, then the Let Me Choose view is displayed directly.
 
-Options are also provided to inclue embeds (inline-attached images) and apply a file-type filter; these items are covered in detail in the Advanced Use section.
+Options are also provided to include embeds (inline-attached images) and apply a file-type filter; these items are covered in detail in the Advanced Use section.
 
 ***
 
 For more detailed instructions, please view the **Advanced Use** tab of the [Extract 'Em! documentation](https://tmccoid.tech/extractem).
+
+***
+### The Quickmenu
+![Quickmenu Image](https://tmccoid.tech/images/extractem/screenshots/EE-02_04%20Quick%20Menu.png)
+
