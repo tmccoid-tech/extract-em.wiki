@@ -1,0 +1,1 @@
+[Welcome to Extract 'Em!](https://github.com/tmccoid-tech/extract-em/wiki/Welcome-to-Extract-'Em!)
