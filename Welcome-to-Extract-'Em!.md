@@ -6,7 +6,7 @@ This extension extracts attachments from a folder or an entire account. By defau
 ### Basic Operation
 Extract ‘Em! can be opened by right-clicking on an account, a folder, or a message in Thunderbird and then selecting the corresponding menu item.
 
-If a folder or message is selected as the “extraction source”, the Quickmenu is displayed. (If a message is selected, the source is the folder in which the message resides -- not the message itself.) The Quickmenu provides the following options:
+If a folder or message is selected as the “extraction source”, the _Quickmenu_ is displayed. (If a message is selected, the source is the folder in which the message resides -- not the message itself.) The Quickmenu provides the following options:
 
 * **Extract Now**: immediately attempts to extract all attachments from the selected folder, omitting subfolders (if present)
 * **Extract Now (+ subfolders)**: immediately attempts to extract all attachments from the selected folder and its subfolders; this option is only available when subfolders are present
@@ -18,7 +18,7 @@ Options are also provided to include embeds (inline-attached images) and apply a
 
 ***
 ### Advanced Use
-For more detailed instructions, please view the **Advanced Use** tab of the [Extract 'Em! documentation](https://tmccoid.tech/extractem).
+For more detailed instructions and descriptions of the various extension options/setting, please explore the **Advanced Use** tab of the [Extract 'Em! documentation](https://tmccoid.tech/extractem).
 
 ***
 ### The Quickmenu
