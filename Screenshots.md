@@ -1,6 +1,6 @@
 __Select Source__
 
-![Select Source](https://tmccoid.tech/images/extractem/screenshots/EE-01%20Context%20Menu.png?1)
+![Select Source](https://tmccoid.tech/images/extractem/screenshots/EE-01%20Context%20Menu.png)
 ***
 __Quickmenu__
 
