@@ -1,20 +1,22 @@
 ## ![Extract 'Em! icon](/tmccoid-tech/extract-em/raw/main/icons/extractem-32px.png) What is _Extract 'Em!_ ?!?
 Extract 'Em! is an add-on/extension for the [Mozilla Thunderbird](https://www.thunderbird.net/) email client application.
 
-This extension extracts attachments from a folder or an entire account. By default, extracted attachments are packaged in one or more .zip files.
+This extension extracts attachments from individual messages, a set of messages, a folder or an entire account. By default, extracted attachments are packaged in one or more .zip files.
 
 ### Basic Operation
 Extract ‘Em! can be opened by right-clicking on an account, a folder, or a message in Thunderbird and then selecting the corresponding menu item.
 
-If a folder or message is selected as the “extraction source”, the _Quickmenu_ is displayed. (If a message is selected, the source is the folder in which the message resides -- not the message itself.) The Quickmenu provides the following options:
+* Account selection: the Let Me Choose view is presented (see below)
+* Folder selection: by default, the Quickmenu is displayed; the Quickmenu provides the following options:
+    * **Extract Now**: immediately attempts to extract all attachments from the selected folder, omitting subfolders (if present)
+    * **Extract Now (+ subfolders)**: immediately attempts to extract all attachments from the selected folder and its subfolders; this option is only available when subfolders are present
+    * **Let Me Choose**: allows for the selective inclusion of specific folders; attachments must be discovered before they are extracted
+* Message selection: right-clicking on an item in the Message List presents three Extract 'Em! menu options:
+    * This Message: limits extraction to the specifically selected message (not available when multiple messages are selected)
+    * Selected Messages: limits extraction to the selection set; (NOTE: if a message outside of the selection set is right-clicked, the other selected messages will be ignored)
+    * Listed Messages: extracts from all items in the Message List; this is useful in situations where message filters are applied
 
-* **Extract Now**: immediately attempts to extract all attachments from the selected folder, omitting subfolders (if present)
-* **Extract Now (+ subfolders)**: immediately attempts to extract all attachments from the selected folder and its subfolders; this option is only available when subfolders are present
-* **Let Me Choose**: allows for the selective inclusion of specific folders; attachments must be discovered before they are extracted
-
-If an account is selected as the source, then the Let Me Choose view is displayed directly.
-
-Options are also provided to include embeds (inline-attached images) and apply a file-type filter; these items are covered in detail in the Advanced Use section.
+The Quickmenu and Let Me Choose views provide options to include embeds (inline-attached images) and apply an attachment file-type filter; these items are covered in detail in the Advanced Use section.
 
 ***
 ### Advanced Use
