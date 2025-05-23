@@ -7,10 +7,10 @@ This extension extracts attachments from individual messages, a set of messages,
 Extract ‘Em! can be opened by right-clicking on an account, a folder, or a message in Thunderbird and then selecting the corresponding menu item.
 
 * **Account selection**: the Let Me Choose view is presented (see below)
-* **Folder selection**: by default, the Quickmenu is displayed; the Quickmenu provides the following options:
-    * <u>Extract Now</u>: immediately attempts to extract all attachments from the selected folder, omitting subfolders (if present)
-    * <u>Extract Now</u> (+ subfolders)**: immediately attempts to extract all attachments from the selected folder and its subfolders; this option is only available when subfolders are present
-    * <u>Let Me Choose</u>: allows for the selective inclusion of specific folders; attachments must be discovered before they are extracted
+* <u>Folder selection</U>: by default, the Quickmenu is displayed; the Quickmenu provides the following options:
+    * **Extract Now**: immediately attempts to extract all attachments from the selected folder, omitting subfolders (if present)
+    * **Extract Now** (+ subfolders)**: immediately attempts to extract all attachments from the selected folder and its subfolders; this option is only available when subfolders are present
+    * **Let Me Choose**: allows for the selective inclusion of specific folders; attachments must be discovered before they are extracted
 * **Message selection**: right-clicking on an item in the Message List presents three Extract 'Em! menu options:
     * <u>This Message</u>: limits extraction to the specifically selected message (not available when multiple messages are selected)
     * <u>Selected Messages</u>: limits extraction to the selection set; (NOTE: if a message outside of the selection set is right-clicked, the other selected messages will be ignored)
