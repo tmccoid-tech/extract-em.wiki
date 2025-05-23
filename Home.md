@@ -3,7 +3,7 @@ Extract 'Em! is an add-on/extension for the [Mozilla Thunderbird](https://www.th
 
 This extension extracts attachments from individual messages, a set of messages, a folder or an entire account. By default, extracted attachments are packaged in one or more .zip files.
 
-### Basic Operation
+### Basic Operation/First-time Use
 Extract ‘Em! can be opened by right-clicking on an account, a folder, or a message in Thunderbird and then selecting the corresponding menu item.
 
 * **Account selection**: the Let Me Choose view is presented (see below)<br/><br/>
