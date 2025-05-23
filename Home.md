@@ -8,13 +8,13 @@ Extract ‘Em! can be opened by right-clicking on an account, a folder, or a mes
 
 * **Account selection**: the Let Me Choose view is presented (see below)
 * **Folder selection**: by default, the Quickmenu is displayed; the Quickmenu provides the following options:
-    * _Extract Now_: immediately attempts to extract all attachments from the selected folder, omitting subfolders (if present)
-    * _Extract Now_ (+ subfolders)**: immediately attempts to extract all attachments from the selected folder and its subfolders; this option is only available when subfolders are present
-    * _Let Me Choose_: allows for the selective inclusion of specific folders; attachments must be discovered before they are extracted
+    * <u>Extract Now</u>: immediately attempts to extract all attachments from the selected folder, omitting subfolders (if present)
+    * <u>Extract Now</u> (+ subfolders)**: immediately attempts to extract all attachments from the selected folder and its subfolders; this option is only available when subfolders are present
+    * <u>Let Me Choose</u>: allows for the selective inclusion of specific folders; attachments must be discovered before they are extracted
 * **Message selection**: right-clicking on an item in the Message List presents three Extract 'Em! menu options:
-    * _This Message_: limits extraction to the specifically selected message (not available when multiple messages are selected)
-    * _Selected Messages_: limits extraction to the selection set; (NOTE: if a message outside of the selection set is right-clicked, the other selected messages will be ignored)
-    * _Listed Messages_: extracts from all items in the Message List; this is useful in situations where message filters are applied
+    * <u>This Message</u>: limits extraction to the specifically selected message (not available when multiple messages are selected)
+    * <u>Selected Messages</u>: limits extraction to the selection set; (NOTE: if a message outside of the selection set is right-clicked, the other selected messages will be ignored)
+    * <u>Listed Messages</u>: extracts from all items in the Message List; this is useful in situations where message filters are applied
 
 The Quickmenu and Let Me Choose views provide options to include embeds (inline-attached images) and apply an attachment file-type filter; these items are covered in detail in the Advanced Use section.
 
