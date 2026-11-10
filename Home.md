@@ -24,4 +24,4 @@ For more detailed instructions and descriptions of the various extension options
 
 ***
 ### The Quickmenu
-![Quickmenu Image](https://tmccoid.tech/images/extractem/screenshots/EE-02_04%20Quick%20Menu.png)
+![Quickmenu Image](https://tmccoid.tech/images/extractem/screenshots/EE-02_05_quick_menu.webp)
