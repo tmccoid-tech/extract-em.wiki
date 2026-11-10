@@ -10,6 +10,10 @@ __Immediate Extraction__
 
 ![Immediate Extraction](https://github.com/user-attachments/assets/fa3fc717-8785-4901-8989-23da1e5ea149)
 ***
+__Purge Mode__
+
+![Purge Mode](https://github.com/user-attachments/assets/4bd4be38-3e24-4b02-a4e0-e1885c729f0a)
+***
 __Let Me Choose__
 
 ![Let Me Choose](https://github.com/user-attachments/assets/fde0a1a7-dc8f-4b34-a4bf-99cbe88ea063)
@@ -24,11 +28,11 @@ __Image Zoom__
 ***
 __File-type Filter__
 
-![File-type Filter](https://tmccoid.tech/images/extractem/screenshots/EE-07%20File%20Type%20Filter.png)
+![File-type Filter](https://github.com/user-attachments/assets/30e0e748-a76a-4ea4-95a8-b27b1a209b85)
 ***
 __Filename Pattern__
 
-![Filename Pattern](https://tmccoid.tech/images/extractem/screenshots/EE-08%20Filename%20Pattern.png)
+![Filename Pattern](https://github.com/user-attachments/assets/b481dd1b-85ef-4609-ba46-c6c345f9bb13)
 ***
 __Extension Settings__ (w/default options selected)
 
