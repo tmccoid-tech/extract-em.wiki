@@ -42,3 +42,10 @@ __Filename Pattern__
 
 ![Filename Pattern](https://github.com/user-attachments/assets/b481dd1b-85ef-4609-ba46-c6c345f9bb13)
 ***
+__General Options__
+
+![General Options](https://github.com/user-attachments/assets/e3d2f972-713e-4502-ac57-9920d3bf6448)
+***
+__Limit to Specific Folders__
+
+![Automation Folders](https://github.com/user-attachments/assets/184ecae2-5da9-4e22-ae16-f533d659164e)
