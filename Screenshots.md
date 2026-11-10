@@ -4,7 +4,7 @@ __Select Source__
 ***
 __Quickmenu__
 
-![Quick Menu](https://tmccoid.tech/images/extractem/screenshots/EE-02_04%20Quick%20Menu.png)
+![Quick Menu](https://github.com/user-attachments/assets/67b9dd13-03f1-49f9-b7c5-3b6f7fa0d2c5)
 ***
 __Immediate Extraction__
 
