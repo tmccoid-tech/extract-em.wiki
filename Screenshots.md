@@ -1,6 +1,7 @@
 __Select Source__
 
-![Select Source](https://tmccoid.tech/images/extractem/screenshots/EE-01%20Context%20Menu.png)
+![Select Source](https://github.com/user-attachments/assets/334496d4-7140-4449-b53a-303d87c41527)
+
 ***
 __Quickmenu__
 
@@ -8,7 +9,8 @@ __Quickmenu__
 ***
 __Immediate Extraction__
 
-![Immediate Extraction](https://tmccoid.tech/images/extractem/screenshots/EE-03_05%20Extract%20Immediate.png)
+![Immediate Extraction](https://github.com/user-attachments/assets/fa3fc717-8785-4901-8989-23da1e5ea149)
+
 ***
 __Let Me Choose__
 
